@@ -1,0 +1,46 @@
+[
+  {
+    "op": "calibration_add",
+    "record": "cal0"
+  },
+  {
+    "op": "calibration_query"
+  },
+  {
+    "op": "calibration_add",
+    "record": "cal1"
+  },
+  {
+    "op": "calibration_seal"
+  },
+  {
+    "op": "forward",
+    "samples": [
+      "tex0",
+      "tex1",
+      "tex2"
+    ]
+  },
+  {
+    "op": "open_edit",
+    "session": "edit0",
+    "sample": "tex0"
+  },
+  {
+    "op": "propose_update",
+    "candidate": "mix-near-singular"
+  },
+  {
+    "op": "inverse",
+    "session": "edit0"
+  },
+  {
+    "op": "propose_update",
+    "candidate": "mix-regular"
+  },
+  {
+    "op": "inverse_edit",
+    "session": "edit0",
+    "edit": "coarse-zero"
+  }
+]
